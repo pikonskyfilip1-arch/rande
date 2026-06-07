@@ -3,27 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Důležitý dotazník</title>
+<title>Důležitý dotazník v2</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
-  --cream: #FAF7F2;
-  --warm: #F0EAE0;
-  --accent: #C4714A;
-  --accent-light: #E8C4B0;
-  --dark: #2A1F1A;
-  --muted: #8A7060;
-  --card-bg: #FFFCF8;
+  --cream: #FAF7F2; --warm: #F0EAE0; --accent: #C4714A;
+  --accent-light: #E8C4B0; --dark: #2A1F1A; --muted: #8A7060; --card-bg: #FFFCF8;
 }
 body {
-  min-height: 100vh;
-  background: var(--cream);
+  min-height: 100vh; background: var(--cream);
   font-family: 'DM Sans', sans-serif;
   display: flex; align-items: center; justify-content: center;
-  padding: 2rem 1rem;
-  overflow-x: hidden;
+  padding: 2rem 1rem; overflow-x: hidden;
 }
 body::before {
   content: ''; position: fixed; top: -40%; right: -20%;
@@ -45,10 +38,8 @@ body::after {
   to   { opacity: 1; transform: translateY(0); }
 }
 .card {
-  background: var(--card-bg);
-  border: 1px solid #E8DDD4;
-  border-radius: 24px;
-  padding: 2.75rem 2.25rem 2.25rem;
+  background: var(--card-bg); border: 1px solid #E8DDD4;
+  border-radius: 24px; padding: 2.75rem 2.25rem 2.25rem;
   text-align: center;
   box-shadow: 0 2px 40px rgba(196,113,74,0.08), 0 1px 8px rgba(0,0,0,0.04);
 }
@@ -59,10 +50,7 @@ body::after {
   padding: 4px 14px; border-radius: 100px; margin-bottom: 1.5rem;
 }
 .emoji { font-size: 52px; display: block; margin-bottom: 1.25rem; line-height: 1; }
-h1 {
-  font-family: 'Playfair Display', serif; font-size: 22px;
-  font-weight: 400; color: var(--dark); line-height: 1.45; margin-bottom: 0.75rem;
-}
+h1 { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 400; color: var(--dark); line-height: 1.45; margin-bottom: 0.75rem; }
 .sub { font-size: 14px; color: var(--muted); line-height: 1.65; margin-bottom: 2rem; }
 .sub strong { color: var(--dark); font-weight: 500; }
 .btn-row { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
@@ -91,11 +79,11 @@ h1 {
 .dot { width: 6px; height: 6px; border-radius: 50%; background: #E0D6CE; transition: background 0.3s; }
 .dot.done { background: var(--accent); }
 .final-line { font-size: 12px; color: var(--muted); margin-top: 1.25rem; font-style: italic; }
-.mystery-box {
+.info-box {
   background: #F5E8DF; border-radius: 14px; padding: 1rem 1.25rem;
   margin: 0 0 1.75rem; font-size: 13px; color: var(--muted); line-height: 1.6;
 }
-.mystery-box strong { color: var(--accent); }
+.info-box strong { color: var(--accent); }
 </style>
 </head>
 <body>
@@ -105,9 +93,9 @@ h1 {
 <div class="slide active" id="s0">
   <div class="card">
     <span class="emoji">💌</span>
-    <h1>Tento dotazník je určen<br><em>pro tu nejkrásnější holku</em></h1>
+    <h1>Dotazník v2.0<br><em>pro tu nejkrásnější holku</em></h1>
     <div class="divider"></div>
-    <p class="sub">Pečlivě vyplňte všechny otázky. Správné odpovědi budou náležitě odměněny. Výsledky jsou závazné.</p>
+    <p class="sub">Víme, že minule to nevyšlo. Tento dotazník je druhý pokus — a jak se říká, druhý pokus bývá ten pravý.</p>
     <div class="btn-row">
       <button class="btn btn-yes" onclick="next(1)">Pokračovat →</button>
       <button class="btn" id="no0" onclick="shake('no0')">Ne, díky</button>
@@ -115,115 +103,130 @@ h1 {
   </div>
 </div>
 
-<!-- SLIDE 1 — Otázka 1: Středa -->
+<!-- SLIDE 1 — Nevadí že minule nevyšlo? -->
 <div class="slide" id="s1">
   <div class="card">
     <div class="progress" id="prog1"></div>
-    <span class="tag">Otázka 1 / 6</span>
-    <span class="emoji">📅</span>
-    <h1>Máte v úterý <em>2. června</em><br>čas po škole?</h1>
-    <p class="sub">Termín byl pečlivě vybrán. Snad vám to do rozvrhu sedí.</p>
+    <span class="tag">Otázka 1 / 7</span>
+    <span class="emoji">🙈</span>
+    <h1>Nevadí vám, že<br><em>minule to nevyšlo?</em></h1>
+    <p class="sub">Okolnosti byly mimo kontrolu. Tentokrát byl termín i plán připraven s mnohem větší péčí. A odhodláním.</p>
     <div class="btn-row">
-      <button class="btn btn-yes" onclick="next(2)">Ano, mám!</button>
-      <button class="btn" id="no1" onclick="shake('no1')">Nemám</button>
+      <button class="btn btn-yes" onclick="next(2)">Nevadí 🙂</button>
+      <button class="btn" id="no1" onclick="shake('no1')">Vadí</button>
     </div>
   </div>
 </div>
 
-<!-- SLIDE 2 — Otázka 2: Vyzvednout -->
+<!-- SLIDE 2 — Datum -->
 <div class="slide" id="s2">
   <div class="card">
     <div class="progress" id="prog2"></div>
-    <span class="tag">Otázka 2 / 6</span>
-    <span class="emoji">🚗</span>
-    <h1>Jste schopna po škole<br><em>počkat a být vyzvednuta?</em></h1>
-    <p class="sub">Přesné místo a čas vyzvednutí bude upřesněno. Řidič je spolehlivý, orientuje se v Ostravě a nezabloudí. Většinou.</p>
+    <span class="tag">Otázka 2 / 7</span>
+    <span class="emoji">📅</span>
+    <h1>Máte v úterý <em>9. června</em><br>čas po škole?</h1>
+    <p class="sub">Konkrétně od <strong>13:10</strong>. Termín byl tentokrát vybrán s rozmyslem a žádné překvapky se neplánují.</p>
     <div class="btn-row">
-      <button class="btn btn-yes" onclick="next(3)">Zvládnu to!</button>
-      <button class="btn" id="no2" onclick="shake('no2')">Raději ne</button>
+      <button class="btn btn-yes" onclick="next(3)">Ano, mám!</button>
+      <button class="btn" id="no2" onclick="shake('no2')">Nemám</button>
     </div>
   </div>
 </div>
 
-<!-- SLIDE 3 — Otázka 3: Centrum Ostravy -->
+<!-- SLIDE 3 — Vyzvednout -->
 <div class="slide" id="s3">
   <div class="card">
     <div class="progress" id="prog3"></div>
-    <span class="tag">Otázka 3 / 6</span>
-    <span class="emoji">📍</span>
-    <h1>Nevadí vám <em>centrum Ostravy</em><br>jako destinace?</h1>
-    <div class="mystery-box">
-      <strong>🤫 Tip:</strong> Lokace je zatím tajná. Víme jen, že se nachází v centru Ostravy a že tato kavárna už někdy v minulosti padla do řeči…
-    </div>
+    <span class="tag">Otázka 3 / 7</span>
+    <span class="emoji">🚗</span>
+    <h1>Jste schopna po škole<br><em>počkat a být vyzvednuta?</em></h1>
+    <p class="sub">Přesné místo srazu bude upřesněno. Řidič je spolehlivý, orientuje se v Ostravě a tentokrát nezabloudí.</p>
     <div class="btn-row">
-      <button class="btn btn-yes" onclick="next(4)">Centrum je fajn!</button>
-      <button class="btn" id="no3" onclick="shake('no3')">Nechci</button>
+      <button class="btn btn-yes" onclick="next(4)">Zvládnu to!</button>
+      <button class="btn" id="no3" onclick="shake('no3')">Raději ne</button>
     </div>
   </div>
 </div>
 
-<!-- SLIDE 4 — Otázka 4: Kafe -->
+<!-- SLIDE 4 — Cokafe -->
 <div class="slide" id="s4">
   <div class="card">
     <div class="progress" id="prog4"></div>
-    <span class="tag">Otázka 4 / 6</span>
+    <span class="tag">Otázka 4 / 7</span>
     <span class="emoji">☕</span>
-    <h1>Budete mít chuť na<br><em>kávu, nebo spíš na čaj?</em></h1>
-    <p class="sub">Tato otázka je čistě informativní. Objednávka bude plně respektována. Platí hostitel — tedy já.</p>
+    <h1>Lokace je tentokrát<br><em>Cokafe, centrum Ostravy</em></h1>
+    <div class="info-box">
+      <strong>📍 Již odhaleno:</strong> Žádné tajemství — kavárna Cokafe. Ta, co už někdy padla do řeči. Snad to nevadí, že výběr padl právě na ni.
+    </div>
     <div class="btn-row">
-      <button class="btn btn-yes" onclick="next(5)">Kávu beru!</button>
-      <button class="btn btn-yes" onclick="next(5)">Čaj / jiné také 🙂</button>
+      <button class="btn btn-yes" onclick="next(5)">Zní to dobře!</button>
+      <button class="btn" id="no4" onclick="shake('no4')">Nechci tam</button>
     </div>
   </div>
 </div>
 
-<!-- SLIDE 5 — Otázka 5: Kolik času -->
+<!-- SLIDE 5 — Chuť na kafe -->
 <div class="slide" id="s5">
   <div class="card">
     <div class="progress" id="prog5"></div>
-    <span class="tag">Otázka 5 / 6</span>
-    <span class="emoji">⏱️</span>
-    <h1>Kolik času byste<br><em>mohla věnovat tomuto setkání?</em></h1>
-    <p class="sub">Žádná správná nebo špatná odpověď. I 30 minut se počítá. I 3 hodiny by nikdo neodmítl.</p>
+    <span class="tag">Otázka 5 / 7</span>
+    <span class="emoji">🍵</span>
+    <h1>Budete mít chuť<br><em>na kávu nebo čaj?</em></h1>
+    <p class="sub">Tato otázka je čistě informativní. Objednávka bude plně respektována. Platí hostitel.</p>
     <div class="btn-row">
-      <button class="btn btn-yes" onclick="next(6)">Klidně hodku i víc</button>
-      <button class="btn btn-yes" onclick="next(6)">Tak hodinku</button>
+      <button class="btn btn-yes" onclick="next(6)">Kávu určitě!</button>
+      <button class="btn btn-yes" onclick="next(6)">Spíš čaj 🍵</button>
     </div>
   </div>
 </div>
 
-<!-- SLIDE 6 — Otázka 6: Závěrečná -->
+<!-- SLIDE 6 — Barber disclaimer -->
 <div class="slide" id="s6">
   <div class="card">
     <div class="progress" id="prog6"></div>
-    <span class="tag">Otázka 6 / 6</span>
-    <span class="emoji">🌸</span>
-    <h1>Poslední a <em>nejdůležitější</em> otázka</h1>
-    <p class="sub">Souhlasíte s tím, že strávíte středeční odpoledne s někým, kdo na vás myslí každý den a moc vás miluje?</p>
+    <span class="tag">Otázka 6 / 7</span>
+    <span class="emoji">✂️</span>
+    <h1>Nevadí vám, že budu<br><em>moci pouze na pár hodin?</em></h1>
+    <p class="sub">Hostitel má bohužel později barbera — takže čas je omezený, ale o to víc si ho bude vážit. Kvalita nad kvantitu.</p>
     <div class="btn-row">
-      <button class="btn btn-yes" onclick="next(7)">Souhlasím ✓</button>
-      <button class="btn" id="no6" onclick="shake('no6')">Nesouhlasím</button>
+      <button class="btn btn-yes" onclick="next(7)">Nevadí mi to</button>
+      <button class="btn" id="no6" onclick="shake('no6')">Vadí</button>
     </div>
   </div>
 </div>
 
-<!-- SLIDE 7 — Výsledek -->
+<!-- SLIDE 7 — Závěrečná -->
 <div class="slide" id="s7">
+  <div class="card">
+    <div class="progress" id="prog7"></div>
+    <span class="tag">Otázka 7 / 7</span>
+    <span class="emoji">🌸</span>
+    <h1>Poslední a <em>nejdůležitější</em> otázka</h1>
+    <p class="sub">Souhlasíte s tím, že strávíte úterní odpoledne s někým, kdo na vás myslí každý den a moc vás miluje?</p>
+    <div class="btn-row">
+      <button class="btn btn-yes" onclick="next(8)">Souhlasím ✓</button>
+      <button class="btn" id="no7" onclick="shake('no7')">Nesouhlasím</button>
+    </div>
+  </div>
+</div>
+
+<!-- SLIDE 8 — Výsledek -->
+<div class="slide" id="s8">
   <div class="card">
     <span class="emoji">🎉</span>
     <h1>Perfektní výsledky!<br><em>Dotazník úspěšně vyplněn.</em></h1>
     <div class="divider"></div>
-    <p class="sub">Vaše odpovědi byly zaznamenány a předány příslušné osobě.<br><br>Brzy obdržíte potvrzení s přesným místem a časem vyzvednutí. 😊</p>
+    <p class="sub">Vaše odpovědi byly zaznamenány a předány příslušné osobě.<br><br>Těšíme se na úterý <strong>9. června od 13:10</strong> — Cokafe, centrum Ostravy. 😊</p>
     <div class="btn-row">
       <button class="btn btn-yes" onclick="reset()">Začít znovu</button>
     </div>
-    <p class="final-line">Těším se na úterý ☕</p>
+    <p class="final-line">Tentokrát to vyjde ☕</p>
   </div>
 </div>
 
 </div>
 <script>
-const TOTAL = 6;
+const TOTAL = 7;
 function dots(current) {
   let h = '';
   for(let i=1;i<=TOTAL;i++) h += `<div class="dot${i<=current?' done':''}"></div>`;
